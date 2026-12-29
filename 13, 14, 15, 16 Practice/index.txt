@@ -1,0 +1,93 @@
+SMIT React Native Classes
+
+Class 13:
+•	Node JS is a free, open source, cross platform JavaScript runtime environment.
+•	It allows us to execute JS code outside of a web browser.
+1.	To check node version: node -v
+2.	To change directory: cd folder name
+3.	One step back  ..cd
+4.	To run JS file write: node index.js
+Class 14:
+•	Npm stands for nodes package manager
+•	To setup package.json  npm init -y
+•	To change your command go to ‘script’ object and write ‘start’: “node filename(index.js)” go to cmd and write npm start
+
+Web-based user interface - browser-accessible visual and interactive layer of a web application that allows users to interact with content and functionality without installing software locally.
+Web-UI - A Web UI is the visual layout of a web application that enables users to view information, enter data, and perform actions through a web browser.
+
+REACT VS REACT NATIVE
+•	React: A JavaScript library focused on building web user interfaces.
+•	React Native: A framework for building native mobile apps using React’s component model.
+
+RECONCILIATION:
+Reconciliation in React Native is the process React uses to determine what changed in your UI when state or props update.
+
+•	Creates a new Virtual DOM tree.
+•	Compares it with the previous tree.
+•	Applies only the necessary DOM mutations.
+
+Class 15:
+React native setup: npx create-expo-app@latest
+
+
+
+
+Class 16:
+Resest-projects.js
+
+	This script is used to reset the project to a blank state.
+	It deletes or moves /src or /scripts directories to /example based on user input and creates new and creates a /src/app directory with an index.tsx and _layout.tsx file.
+	Demo images in /assets/images are deleted or moved along with them
+	You can remove reset-project script from package.json and safely delete this file after running this.
+
+    backgroundColor: '#4b1b00', // background color kliye
+    height:500, // height unit without strings
+    width:'80%',
+    // padding   space between border and text (inner space of the box)
+    // margin space between border and other elements (outer space of the box)
+
+
+
+	and </>: These are the opening and closing tags of a React Fragment, which is a way to group children without adding an extra DOM node.
+
+<>
+  
+<AppTabs/>
+ </>
+
+	A Node is a generic interface that represents a single point in the DOM tree. It can be of various types, such as elements, text, comments, or even document fragments. Every object in the DOM tree is a Node, making it the base class for all DOM objects.
+
+const indexContent = `import { Text, View, StyleSheet } from "react-native";
+
+export default function Index() {
+  return (
+    <View style={styles.container}>
+      <Text>Edit src/app/index.tsx to edit this screen.</Text>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+});
+`;
+
+const layoutContent = `import { Stack } from "expo-router";
+
+export default function RootLayout() {
+  return <Stack />;
+}
+`;
+
+const rl = readline.createInterface({
+  input: process.stdin,
+  output: process.stdout,
+});
+
+
+
+
