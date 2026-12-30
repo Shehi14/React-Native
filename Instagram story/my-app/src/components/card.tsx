@@ -14,7 +14,7 @@ export default function Story({imageUrl, ntext}:Props){
   source={{ uri: imageUrl }} />   
 
 <Text 
-className='black, arial' 
+className='text-fuchsia-400' 
 style={design.nametxt}> {ntext}</Text> 
             
       </View>
